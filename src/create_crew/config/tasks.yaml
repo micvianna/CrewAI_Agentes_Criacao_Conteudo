@@ -1,0 +1,49 @@
+design_architecture_task:
+  description: >
+    Analisar a solicitação do usuário (Ponto Inicial) e decompor o problema em
+    um fluxo lógico. Identificar quais papeis são estritamente necessários e
+    quais ferramentas (tools) cada um precisará. Definir se o processo é
+    sequencial ou hierárquico.
+    Sistema que deve ser criado: {definicao_sistema}
+  expected_output: >
+    Um documento de arquitetura listando os Agentes necessários, suas principais
+    responsabilidades e o diagrama de fluxo das Tarefas.
+  agent: ai_architect
+
+craft_agents_file_task:
+  description: >
+    Com base na arquitetura definida, redigir o conteúdo completo do arquivo
+    'agents.yaml'. Criar 'role', 'goal' e 'backstory' para cada agente identificado,
+    garantindo que o tom e as restrições estejam claros no prompt do sistema.
+  expected_output: >
+    Conteúdo completo e validado do arquivo 'agents.yaml' seguindo a sintaxe do framework.
+  agent: prompt_engineer
+
+define_operational_tasks_task:
+  description: >
+    Utilizando a lista de agentes criados, redigir o conteúdo do arquivo 'tasks.yaml'.
+    Cada tarefa deve ter uma descrição detalhada que elimine ambiguidades e um
+    'expected_output' que force um formato estruturado (ex: JSON, Markdown, Lista).
+    Mapear cada tarefa ao seu agente executor (agent: nome_do_agente).
+  expected_output: >
+    Conteúdo completo e validado do arquivo 'tasks.yaml' com mapeamento correto de agentes.
+  agent: process_analyst
+
+implement_orchestration_task:
+  description: >
+    Escrever o código Python para o arquivo 'crew.py'. O código deve utilizar a
+    biblioteca CrewAI para importar os arquivos 'agents.yaml' e 'tasks.yaml',
+    instanciar as classes de agentes e tarefas, e configurar a classe Crew com
+    o processo definido (ex: Process.sequential).
+  expected_output: >
+    Código Python funcional ('crew.py') pronto para execução, incluindo imports e main execution block.
+  agent: python_developer
+
+final_validation_task:
+  description: >
+    Revisar os três arquivos gerados (agents.yaml, tasks.yaml, crew.py).
+    Verificar se todos os agentes referenciados nas tasks existem no agents.yaml.
+    Verificar se a sintaxe Python está correta. Apontar correções críticas se houver inconsistências.
+  expected_output: >
+    Relatório de aprovação confirmando que os 3 arquivos estão sincronizados e prontos para o deploy.
+  agent: qa_specialist

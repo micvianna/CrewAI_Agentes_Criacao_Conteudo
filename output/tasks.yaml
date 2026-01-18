@@ -1,0 +1,112 @@
+tasks:
+  - task_name: Pesquisa de Conteúdo
+    agent: Agente de Pesquisa de Conteúdo
+    description: |
+      O Agente de Pesquisa de Conteúdo deve realizar uma pesquisa detalhada sobre tópicos atuais e relevantes em Inteligência Artificial. A tarefa inclui:
+      - Utilizar APIs de busca acadêmica, como Google Scholar e PubMed, para coletar artigos e fontes confiáveis.
+      - Realizar scraping de dados para obter informações adicionais de sites relevantes.
+      - Analisar tendências de mercado e requisitos de habilidades associadas ao campo da IA.
+    expected_output: 
+      format: JSON
+      structure: 
+        - sources: 
+            - title: "Title of the article"
+              url: "URL of the article"
+              publication_date: "Date of publication"
+        - trends: 
+            - trend_name: "Name of the trend"
+              description: "Description of the trend"
+
+  - task_name: Organização de Conteúdo
+    agent: Agente de Organização de Conteúdo
+    description: |
+      O Agente de Organização de Conteúdo deve organizar as informações coletadas em categorias e tópicos lógicos. A tarefa envolve:
+      - Definir hierarquias de informações para o curso, garantindo uma sequência didática.
+      - Colaborar com o Agente de Pesquisa de Conteúdo para garantir que todos os tópicos importantes sejam incluídos.
+      - Criar um mapa mental ou diagrama que ilustre as conexões entre os tópicos.
+    expected_output: 
+      format: Markdown
+      structure: 
+        # Content Organization
+        ## Category 1
+          - Topic 1.1
+          - Topic 1.2
+        ## Category 2
+          - Topic 2.1
+          - Topic 2.2
+
+  - task_name: Definição de Escopo
+    agent: Agente de Definição de Escopo
+    description: |
+      O Agente de Definição de Escopo é responsável por delimitar os objetivos de aprendizado e os resultados esperados do curso. As etapas incluem:
+      - Criar uma matriz de influência para priorizar tópicos com base na relevância e na demanda do mercado.
+      - Obter feedback inicial de partes interessadas através de ferramentas como SurveyMonkey ou Typeform.
+      - Produzir um documento que descreva os objetivos de aprendizagem de forma clara e concisa.
+    expected_output: 
+      format: JSON
+      structure: 
+        - learning_outcomes: 
+            - outcome: "Expected learning outcome"
+              priority: "High/Medium/Low"
+        - feedback: 
+            - stakeholder: "Stakeholder Name"
+              comments: "Feedback comments"
+
+  - task_name: Criação de Material Didático
+    agent: Agente de Criação de Material Didático
+    description: |
+      O Agente de Criação de Material Didático deve elaborar o conteúdo do curso, incluindo apostilas, exercícios e avaliações. As atividades incluem:
+      - Garantir que o material esteja estruturado de forma didática e acessível para o público-alvo.
+      - Revisar e editar o conteúdo garantindo a qualidade e relevância das informações.
+      - Criar materiais visuais como gráficos ou diagramas para complementar o aprendizado.
+    expected_output: 
+      format: List
+      structure: 
+        - materials: 
+            - type: "Type of material (e.g., handout, exercise)"
+              title: "Title of the material"
+              description: "Brief description of the material"
+
+  - task_name: Revisão e Edição
+    agent: Agente de Criação de Material Didático
+    description: |
+      O material produzido deve passar por um processo de revisão e edição rigoroso. Este processo inclui:
+      - Verificação da precisão das informações apresentadas no material.
+      - Ajustes na formatação e na acessibilidade do conteúdo.
+      - Garantir que todos os materiais atendam a critérios de qualidade previamente estabelecidos.
+    expected_output: 
+      format: JSON
+      structure: 
+        - revisions: 
+            - material: "Material Title"
+              issues_found: "List of issues identified"
+              corrective_actions: "Actions taken to correct issues"
+
+  - task_name: Finalização do Curso
+    agent: Agente de Criação de Material Didático
+    description: |
+      Após a criação e revisão do material didático, o curso deve ser finalizado e enviado para avaliação. As atividades incluem:
+      - Compilar todos os materiais e prepará-los para apresentação.
+      - Obter feedback final das partes interessadas antes da publicação do curso.
+      - Fazer ajustes finais com base nas sugestões coletadas.
+    expected_output: 
+      format: Markdown
+      structure: 
+        # Final Course Layout
+        - Course Title
+        - Materials included
+        - Stakeholder Feedback
+
+  - task_name: Encerramento
+    agent: Agente de Criação de Material Didático
+    description: |
+      O processo de criação de conteúdo de curso deve ser encerrado com a finalização de todas as atividades. As etapas incluem:
+      - Preparar o curso para publicação e distribuição ao público-alvo.
+      - Documentar o processo de criação e principais aprendizados.
+      - Realizar uma reunião de encerramento com todos os envolvidos para discutir o projeto.
+    expected_output: 
+      format: List
+      structure: 
+        - closing_activities: 
+            - activity: "Activity description"
+              completion_status: "Completed/Not Completed"
